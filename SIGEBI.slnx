@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="SIGEBI.API/SIGEBI.API.csproj" />
+  <Project Path="SIGEBI.Application.Test/SIGEBI.Application.Test.csproj" />
+  <Project Path="SIGEBI.Application/SIGEBI.Application.csproj" />
+  <Project Path="SIGEBI.Domain/SIGEBI.Domain.csproj" />
+  <Project Path="SIGEBI.Infrastructure/SIGEBI.Infrastructure.csproj" />
+  <Project Path="SIGEBI.IOC/SIGEBI.IOC.csproj" />
+  <Project Path="SIGEBI.Model/SIGEBI.Model.csproj" />
+  <Project Path="SIGEBI.Persistence.Test/SIGEBI.Persistence.Test.csproj" />
+  <Project Path="SIGEBI.Persistence/SIGEBI.Persistence.csproj" />
+  <Project Path="SIGEBI.Web/SIGEBI.Web.csproj" />
+</Solution>

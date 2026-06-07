@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "SIGEBI.Application/1.0.0": {
+        "dependencies": {
+          "SIGEBI.Domain": "1.0.0"
+        },
+        "runtime": {
+          "SIGEBI.Application.dll": {}
+        }
+      },
+      "SIGEBI.Domain/1.0.0": {
+        "runtime": {
+          "SIGEBI.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SIGEBI.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SIGEBI.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

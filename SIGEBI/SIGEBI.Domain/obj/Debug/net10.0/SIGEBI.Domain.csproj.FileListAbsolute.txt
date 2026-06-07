@@ -1,0 +1,11 @@
+C:\Users\brail\source\repos\SIGEBI\SIGEBI\SIGEBI.Domain\bin\Debug\net10.0\SIGEBI.Domain.deps.json
+C:\Users\brail\source\repos\SIGEBI\SIGEBI\SIGEBI.Domain\bin\Debug\net10.0\SIGEBI.Domain.dll
+C:\Users\brail\source\repos\SIGEBI\SIGEBI\SIGEBI.Domain\bin\Debug\net10.0\SIGEBI.Domain.pdb
+C:\Users\brail\source\repos\SIGEBI\SIGEBI\SIGEBI.Domain\obj\Debug\net10.0\SIGEBI.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\brail\source\repos\SIGEBI\SIGEBI\SIGEBI.Domain\obj\Debug\net10.0\SIGEBI.Domain.AssemblyInfoInputs.cache
+C:\Users\brail\source\repos\SIGEBI\SIGEBI\SIGEBI.Domain\obj\Debug\net10.0\SIGEBI.Domain.AssemblyInfo.cs
+C:\Users\brail\source\repos\SIGEBI\SIGEBI\SIGEBI.Domain\obj\Debug\net10.0\SIGEBI.Domain.csproj.CoreCompileInputs.cache
+C:\Users\brail\source\repos\SIGEBI\SIGEBI\SIGEBI.Domain\obj\Debug\net10.0\SIGEBI.Domain.dll
+C:\Users\brail\source\repos\SIGEBI\SIGEBI\SIGEBI.Domain\obj\Debug\net10.0\refint\SIGEBI.Domain.dll
+C:\Users\brail\source\repos\SIGEBI\SIGEBI\SIGEBI.Domain\obj\Debug\net10.0\SIGEBI.Domain.pdb
+C:\Users\brail\source\repos\SIGEBI\SIGEBI\SIGEBI.Domain\obj\Debug\net10.0\ref\SIGEBI.Domain.dll
