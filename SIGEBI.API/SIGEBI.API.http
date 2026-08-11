@@ -1,6 +1,21 @@
-@SIGEBI.API_HostAddress = http://localhost:5136
-
-GET {{SIGEBI.API_HostAddress}}/weatherforecast/
+### Obtener categorías
+GET https://localhost:7151/api/Category
 Accept: application/json
 
 ###
+
+### Crear categoría
+POST https://localhost:7151/api/Category
+Content-Type: application/json
+
+{
+  "name": "Programación",
+  "description": "Libros de programación",
+  "isActive": true
+}
+
+###
+
+### Obtener categorías
+GET https://localhost:7151/api/Category
+Accept: application/json
